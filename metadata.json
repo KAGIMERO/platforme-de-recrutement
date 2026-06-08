@@ -1,0 +1,6 @@
+{
+  "name": "Plateforme Recrutement ATS",
+  "description": "Plateforme SaaS ATS (Applicant Tracking System) complète pour Candidats, Recruteurs et Administrateurs, incluant l'architecture technique, le modèle de données, les spécifications de l'API et un prototype interactif de démonstration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
